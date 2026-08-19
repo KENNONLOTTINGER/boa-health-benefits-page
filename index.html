@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Health &amp; Benefits Account Preview Dashboard | Demo UI</title>
+  <meta name="description" content="Interactive demo UI of a Health &amp; Benefits (HSA) account dashboard. Fictional data only — not an official Bank of America product. Preview mockup." />
+  <meta name="keywords" content="health benefits account, HSA dashboard, health savings account demo, benefits account preview, demo UI, mockup" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kennonlottinger.github.io/boa-health-benefits-page/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kennonlottinger.github.io/boa-health-benefits-page/" />
+  <meta property="og:title" content="Health &amp; Benefits Account Preview Dashboard | Demo UI" />
+  <meta property="og:description" content="Interactive demo UI of a Health &amp; Benefits (HSA) account dashboard. Fictional data only — non-affiliated preview mockup." />
+  <meta property="og:image" content="https://kennonlottinger.github.io/boa-health-benefits-page/og-preview.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Health &amp; Benefits Account Preview Dashboard | Demo UI" />
+  <meta name="twitter:description" content="Interactive demo UI of a Health &amp; Benefits (HSA) account dashboard. Fictional data only — non-affiliated preview mockup." />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Health & Benefits Account Preview Dashboard",
+    "url": "https://kennonlottinger.github.io/boa-health-benefits-page/",
+    "description": "A non-affiliated demo/preview UI for a Health & Benefits (HSA) account dashboard. All data shown is entirely fictional and for demonstration purposes only. This is not an official Bank of America product or service.",
+    "applicationCategory": "DemonstrationApplication",
+    "operatingSystem": "Any",
+    "author": {
+      "@type": "Person",
+      "name": "Kennon Lottinger"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ── Header ──────────────────────────────── -->
+  <header>
+    <div class="header-brand">
+      <div class="logo-icon" aria-hidden="true">B</div>
+      <h1>
+        Health &amp; Benefits Account
+        <span>Bank of America — Preview Demo</span>
+      </h1>
+    </div>
+    <span class="preview-badge" aria-label="This is a preview demo">Preview</span>
+  </header>
+
+  <!-- ── Main ────────────────────────────────── -->
+  <main>
+
+    <!-- Demo notice -->
+    <div class="demo-banner" role="note">
+      <span class="banner-icon" aria-hidden="true">⚠️</span>
+      <span><strong>Demo Preview Only.</strong> All account data shown below is entirely fictional and for demonstration purposes only. This is not an official Bank of America product or service.</span>
+    </div>
+
+    <!-- Account summary card -->
+    <section class="card" aria-labelledby="summary-title">
+      <h2 class="card-title" id="summary-title">Account Summary</h2>
+      <div class="account-summary">
+
+        <div class="summary-main">
+          <div class="account-holder">
+            <div class="name">Jane Doe</div>
+            <div class="type">Account type: <span>Health Savings Account (HSA)</span></div>
+          </div>
+          <div class="balance-block">
+            <div class="balance-label">Current Balance</div>
+            <div class="balance-amount">$2,450.00</div>
+          </div>
+        </div>
+
+        <div class="balance-detail">
+          <div class="row">
+            <span class="label">Available Balance</span>
+            <span class="value">$2,300.00</span>
+          </div>
+          <div class="row">
+            <span class="label">Pending Transactions</span>
+            <span class="value pending">−$150.00</span>
+          </div>
+        </div>
+
+        <div class="balance-detail">
+          <div class="row">
+            <span class="label">Account Number</span>
+            <span class="value">••••  ••••  4821</span>
+          </div>
+          <div class="row">
+            <span class="label">Routing Number</span>
+            <span class="value">••••••••</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contribution / limits card -->
+    <section class="card" aria-labelledby="contrib-title">
+      <h2 class="card-title" id="contrib-title">Contributions &amp; Limits (2025)</h2>
+      <div class="contrib-grid">
+        <div class="contrib-stat">
+          <div class="stat-label">Annual Limit</div>
+          <div class="stat-value">$4,150</div>
+        </div>
+        <div class="contrib-stat">
+          <div class="stat-label">YTD Contributions</div>
+          <div class="stat-value green">$2,075</div>
+        </div>
+        <div class="contrib-stat">
+          <div class="stat-label">Remaining</div>
+          <div class="stat-value">$2,075</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>YTD Progress</span>
+          <span>50% of annual limit</span>
+        </div>
+        <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="50% of annual contribution limit reached">
+          <div class="progress-fill" data-pct="50" style="width:0%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent transactions card -->
+    <section class="card" aria-labelledby="txn-title">
+      <h2 class="card-title" id="txn-title">Recent Transactions</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Description</th>
+              <th scope="col">Category</th>
+              <th scope="col" style="text-align:right">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aug 14, 2025</td>
+              <td>Pharmacy — CVS</td>
+              <td><span class="cat-badge pharmacy">Pharmacy</span></td>
+              <td class="amount debit" style="text-align:right">−$42.50</td>
+            </tr>
+            <tr>
+              <td>Aug 10, 2025</td>
+              <td>Doctor Visit Copay — Primary Care</td>
+              <td><span class="cat-badge medical">Medical</span></td>
+              <td class="amount debit" style="text-align:right">−$30.00</td>
+            </tr>
+            <tr>
+              <td>Aug 07, 2025</td>
+              <td>Eye Exam — Vision Plus Clinic</td>
+              <td><span class="cat-badge vision">Vision</span></td>
+              <td class="amount debit" style="text-align:right">−$75.00</td>
+            </tr>
+            <tr>
+              <td>Aug 01, 2025</td>
+              <td>Payroll Contribution</td>
+              <td><span class="cat-badge deposit">Deposit</span></td>
+              <td class="amount credit" style="text-align:right">+$172.92</td>
+            </tr>
+            <tr>
+              <td>Jul 28, 2025</td>
+              <td>Dental Cleaning — SmileCare</td>
+              <td><span class="cat-badge dental">Dental</span></td>
+              <td class="amount debit" style="text-align:right">−$55.00</td>
+            </tr>
+            <tr>
+              <td>Jul 22, 2025</td>
+              <td>Prescription — Walgreens</td>
+              <td><span class="cat-badge pharmacy">Pharmacy</span></td>
+              <td class="amount debit" style="text-align:right">−$18.75</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Quick actions card -->
+    <section class="card" aria-labelledby="actions-title">
+      <h2 class="card-title" id="actions-title">Quick Actions</h2>
+      <div class="actions-grid">
+        <button class="action-btn" id="submit-claim" aria-label="Submit a Claim (demo only)">
+          <span class="btn-icon" aria-hidden="true">📋</span>
+          <span class="btn-label">Submit a Claim</span>
+        </button>
+        <button class="action-btn" id="view-card" aria-label="View Card Details (demo only)">
+          <span class="btn-icon" aria-hidden="true">💳</span>
+          <span class="btn-label">View Card Details</span>
+        </button>
+        <button class="action-btn" id="download-stmt" aria-label="Download Statement (demo only)">
+          <span class="btn-icon" aria-hidden="true">⬇️</span>
+          <span class="btn-label">Download Statement</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ──────────────────────────────── -->
+  <footer>
+    <p>
+      <strong>Disclaimer:</strong> This is a <strong>non-affiliated preview/demo page</strong> and is <strong>not</strong> an official Bank of America product or service.
+      All account names, balances, and transaction data displayed are entirely <strong>fictional and for demonstration purposes only</strong>.
+      "Bank of America" is a registered trademark of Bank of America Corporation; this page has no affiliation with Bank of America Corporation.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
