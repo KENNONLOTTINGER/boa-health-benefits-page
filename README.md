@@ -54,12 +54,13 @@ The following on-page and technical SEO optimizations have been added to this pr
 
 - **`<title>`** — Keyword-optimized title tag: *"Health & Benefits Account Preview Dashboard | Demo UI"*, making the demo purpose clear.
 - **`<meta name="description">`** — Compelling, keyword-rich summary under 160 characters.
-- **`<meta name="keywords">`** — Relevant keyword list (HSA, health benefits account, demo UI, etc.).
+- **`<meta name="keywords">`** — Expanded keyword targeting for health benefits account, HSA dashboard, medical expense tracker, employee benefits portal, and related demo-intent searches.
 - **`<meta name="robots" content="index, follow">`** — Tells crawlers to index the page and follow links.
 - **`<link rel="canonical">`** — Points to the canonical GitHub Pages URL to avoid duplicate-content issues.
 - **Open Graph tags** (`og:title`, `og:description`, `og:type`, `og:url`, `og:image`) — Improves link previews when shared on social media.
 - **Twitter Card tags** (`twitter:card`, `twitter:title`, `twitter:description`) — Enables rich card previews on Twitter/X.
 - **Single `<h1>`** — The page header uses exactly one `<h1>` with descriptive keyword text; all section headings use `<h2>` for proper hierarchy.
+- **"About this demo" content section** — Adds natural descriptive copy near the top of the page to reinforce topical relevance around health savings accounts, employee benefits portals, and medical expense tracking while keeping the fictional/non-affiliated disclaimer clear.
 - **Descriptive `alt`/`aria-label` attributes** — Icon-only elements use `aria-hidden="true"`; interactive buttons have `aria-label` text.
 - **JSON-LD structured data** — `WebApplication` schema (schema.org) describes the page as a non-affiliated demo tool with name, description, and author.
 
